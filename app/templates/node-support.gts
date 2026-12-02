@@ -34,9 +34,10 @@ import { pageTitle } from 'ember-page-title';
             </tr>
           </thead>
           <tbody>
+            <tr><td>26.x</td><td>7.4.0 - Current</td></tr>
             <tr><td>24.x</td><td>6.7.0 - Current</td></tr>
             <tr><td>22.x</td><td>6.2.0 - Current</td></tr>
-            <tr><td>20.x</td><td>5.4.0 - Current</td></tr>
+            <tr><td>20.x</td><td>5.4.0 - 7.3.0</td></tr>
             <tr><td>18.x</td><td>4.6.0 - 6.6.0</td></tr>
             <tr><td>16.x</td><td>3.28.0 - 5.3.0</td></tr>
             <tr><td>14.x</td><td>3.19.0 - 5.0.0</td></tr>
