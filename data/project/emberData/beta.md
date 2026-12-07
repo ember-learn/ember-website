@@ -6,7 +6,7 @@ filter:
 repo: emberjs/data
 lastRelease: 5.9.0-beta.3 # Manually update, see https://libraries.io/npm/ember-data throughout
 channel: beta
-date: 2025-09-05 # Manually update, get date for `lastRelease`
+date: 2026-09-05 # Manually update, get date for `lastRelease`
 changelogPath: CHANGELOG.md
 debugFileName: .js
 ignoreFiles:
